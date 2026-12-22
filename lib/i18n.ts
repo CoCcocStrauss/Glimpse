@@ -1,0 +1,335 @@
+export type Locale = "zh" | "en";
+
+export const ui = {
+  zh: {
+    tarot: "塔罗",
+    iching: "周易",
+    back: "返回",
+    question: "写下一个问题",
+    askTarot: "开始抽牌",
+    askIChing: "开始起卦",
+    daily: "当下传讯",
+    tarotPlaceholder: "例如：这件事接下来会怎样发展？",
+    ichingPlaceholder: "例如：现在推进这件事合适吗？",
+    about: "关于你的问题",
+    dailyHex: "当下之卦",
+    tarotReading: "塔罗解读",
+    ichingReading: "周易解读",
+    reading: "正在解读中…",
+    readingQuestion: "正在结合你的问题解读…",
+    position: ["现状", "关键影响", "可能走向"],
+    upright: "正位",
+    reversed: "逆位",
+    cards: "逐张解读",
+    synthesis: "全局解读",
+    hexReading: "卦象解读",
+    applied: "结合问题解读",
+    tarotNote: "第三张牌表示当前条件下的可能走向，并非确定的事实预测。",
+    ichingNote: "卦象是一种观察处境与变化的线索，具体判断还应结合现实信息。",
+    sourceNote: "解读是对当下处境的参考，请结合现实信息判断。",
+    base: "本卦",
+    changed: "之卦",
+    moving: "动爻",
+    noMoving: "六爻皆不变",
+    selection: "取辞依据",
+    texts: "经文与王弼注",
+    missingNote: "此处未录有直接对应的王弼注。",
+    viewSource: "查看《周易注》原文 ↗",
+    textsNote: "经文据传世《周易》文本整理；王弼注按对应卦爻核对。《彖传》注与爻辞注已分别标出。",
+    referenceLabel: "王弼研究参考：Richard John Lynn《The Classic of Changes》↗",
+    dailyNote: "这是一则当下提示，具体选择仍以现实情况为准。",
+    coinNote: "三枚硬币法生成六爻；天气、地点不参与起卦。",
+    askOtherTarot: "在塔罗里重新问一遍",
+    askOtherIChing: "在周易里重新问一遍",
+    footer: "牌与卦提供思考的线索。重要决定，请结合现实信息。",
+    copyright: "© 2026 Glimpse",
+    retry: "重新解读",
+    retryMessage: "这次解读没有完成。牌与卦保持不变。",
+    unknownError: "模型暂时不可用",
+    cast: "起卦",
+    draw: "抽牌",
+    drawHint: "轻触一张牌抽出并翻开，连续抽三张。",
+    deckLabel: "从牌堆选择三张牌",
+    coinHint: "摇动三轮，每轮落定两组三枚硬币，六爻成卦。",
+    formed: "卦象已成",
+    settling: "硬币正在落定…",
+    shake: "轻触盒子，摇一摇",
+    lines: "六爻 · 自下而上",
+    forming: "六爻渐成",
+    revealed: "牌已翻开",
+    drawing: "正在抽牌",
+    late: "深夜",
+    morning: "上午",
+    noon: "中午",
+    afternoon: "下午",
+    evening: "傍晚",
+    night: "夜晚",
+    near: "附近",
+    originalNotice: "英文译文按本次所取中文经注生成；可展开核对原文。",
+    chineseOriginal: "查看中文原文",
+    renderingCredit: "英文译文依中文原文生成，未转载已出版英译。",
+  },
+  en: {
+    tarot: "Tarot",
+    iching: "I Ching",
+    back: "Back",
+    question: "Write a question",
+    askTarot: "Draw the cards",
+    askIChing: "Cast the coins",
+    daily: "A note for now",
+    tarotPlaceholder: "What might happen next with this?",
+    ichingPlaceholder: "Is this the right time to move forward?",
+    about: "Your question",
+    dailyHex: "The hexagram for now",
+    tarotReading: "Tarot reading",
+    ichingReading: "I Ching reading",
+    reading: "Reading the signs…",
+    readingQuestion: "Reading your question…",
+    position: ["Present", "Key influence", "Possible direction"],
+    upright: "Upright",
+    reversed: "Reversed",
+    cards: "The cards",
+    synthesis: "The whole reading",
+    hexReading: "Reading the hexagram",
+    applied: "In relation to your question",
+    tarotNote:
+      "The third card suggests a possible direction under present conditions, not a fixed prediction.",
+    ichingNote:
+      "The hexagram offers a way to consider the situation and its changes. Weigh it against what you know.",
+    sourceNote: "Use this reading as a perspective alongside the facts of your situation.",
+    base: "Primary hexagram",
+    changed: "Relating hexagram",
+    moving: "Changing lines",
+    noMoving: "No changing lines",
+    selection: "How the text was selected",
+    texts: "Original text and Wang Bi's commentary",
+    missingNote: "No directly corresponding note by Wang Bi is recorded here.",
+    viewSource: "View the Chinese source ↗",
+    textsNote:
+      "English renderings follow the selected classical Chinese passages. The original text is available beneath each passage for comparison.",
+    referenceLabel: "For context on Wang Bi: Richard John Lynn, The Classic of Changes ↗",
+    dailyNote: "A brief note for the present moment. Let real circumstances guide your choices.",
+    coinNote: "Three coins formed each line. Weather and location do not determine the cast.",
+    askOtherTarot: "Ask again with Tarot",
+    askOtherIChing: "Ask again with the I Ching",
+    footer:
+      "Cards and hexagrams offer a way to reflect. Ground important choices in real information.",
+    copyright: "© 2026 Glimpse",
+    retry: "Try the reading again",
+    retryMessage: "The reading could not be completed. Your cards or hexagram remain the same.",
+    unknownError: "The model is temporarily unavailable",
+    cast: "Casting",
+    draw: "Drawing",
+    drawHint: "Tap a card to draw and turn it over. Draw three in all.",
+    deckLabel: "Choose three cards from the deck",
+    coinHint: "Shake three times. Each shake settles two sets of three coins to form six lines.",
+    formed: "The hexagram is formed",
+    settling: "The coins are settling…",
+    shake: "Tap the box to shake",
+    lines: "Six lines · from bottom to top",
+    forming: "The lines are forming",
+    revealed: "The card is revealed",
+    drawing: "Drawing a card",
+    late: "Late night",
+    morning: "Morning",
+    noon: "Midday",
+    afternoon: "Afternoon",
+    evening: "Evening",
+    night: "Night",
+    near: "Nearby",
+    originalNotice:
+      "The English renderings are made from the Chinese passages selected for this cast. Open the originals to compare.",
+    chineseOriginal: "View the Chinese original",
+    renderingCredit:
+      "English renderings are generated from the classical Chinese text; no published English translation is reproduced.",
+  },
+} as const;
+
+const majorNames = [
+  "The Fool",
+  "The Magician",
+  "The High Priestess",
+  "The Empress",
+  "The Emperor",
+  "The Hierophant",
+  "The Lovers",
+  "The Chariot",
+  "Strength",
+  "The Hermit",
+  "Wheel of Fortune",
+  "Justice",
+  "The Hanged Man",
+  "Death",
+  "Temperance",
+  "The Devil",
+  "The Tower",
+  "The Star",
+  "The Moon",
+  "The Sun",
+  "Judgement",
+  "The World",
+];
+const suits = ["Wands", "Cups", "Swords", "Pentacles"];
+const ranks = [
+  "Ace",
+  "Two",
+  "Three",
+  "Four",
+  "Five",
+  "Six",
+  "Seven",
+  "Eight",
+  "Nine",
+  "Ten",
+  "Page",
+  "Knight",
+  "Queen",
+  "King",
+];
+export function tarotName(index: number, locale: Locale, chinese: string) {
+  return locale === "zh"
+    ? chinese
+    : index < 22
+      ? majorNames[index]
+      : `${ranks[(index - 22) % 14]} of ${suits[Math.floor((index - 22) / 14)]}`;
+}
+
+const hexNames = [
+  "The Creative",
+  "The Receptive",
+  "Difficulty at the Beginning",
+  "Youthful Folly",
+  "Waiting",
+  "Conflict",
+  "The Army",
+  "Holding Together",
+  "Small Taming",
+  "Treading",
+  "Peace",
+  "Standstill",
+  "Fellowship",
+  "Great Possession",
+  "Modesty",
+  "Enthusiasm",
+  "Following",
+  "Repairing What Has Decayed",
+  "Approach",
+  "Contemplation",
+  "Biting Through",
+  "Grace",
+  "Splitting Apart",
+  "Return",
+  "Innocence",
+  "Great Taming",
+  "Nourishment",
+  "Great Exceeding",
+  "The Abysmal",
+  "The Clinging",
+  "Influence",
+  "Duration",
+  "Retreat",
+  "Great Power",
+  "Progress",
+  "Darkening of the Light",
+  "The Family",
+  "Opposition",
+  "Obstruction",
+  "Deliverance",
+  "Decrease",
+  "Increase",
+  "Breakthrough",
+  "Coming to Meet",
+  "Gathering Together",
+  "Pushing Upward",
+  "Oppression",
+  "The Well",
+  "Revolution",
+  "The Cauldron",
+  "The Arousing",
+  "Keeping Still",
+  "Development",
+  "The Marrying Maiden",
+  "Abundance",
+  "The Wanderer",
+  "The Gentle",
+  "The Joyous",
+  "Dispersion",
+  "Limitation",
+  "Inner Truth",
+  "Small Exceeding",
+  "After Completion",
+  "Before Completion",
+];
+export function hexName(index: number, locale: Locale, chinese: string) {
+  return locale === "zh" ? chinese : hexNames[index - 1];
+}
+
+const rulesEn = [
+  ["Primary hexagram judgment", "No lines change; read the judgment of the primary hexagram."],
+  [
+    "Changing line of the primary hexagram",
+    "One line changes; read that line of the primary hexagram.",
+  ],
+  [
+    "Two changing lines of the primary hexagram",
+    "Two lines change; read both in the primary hexagram, giving priority to the upper line.",
+  ],
+  [
+    "Judgments of both hexagrams",
+    "Three lines change; read the judgments of both hexagrams, with the primary as the starting point and the relating hexagram as the response.",
+  ],
+  [
+    "Two unchanged lines of the relating hexagram",
+    "Four lines change; read the two unchanged lines in the relating hexagram, giving priority to the lower line.",
+  ],
+  [
+    "Unchanged line of the relating hexagram",
+    "Five lines change; read the sole unchanged line in the relating hexagram.",
+  ],
+  [
+    "Judgment of the relating hexagram",
+    "All lines change; for Qian and Kun read the special use-nine or use-six text, otherwise read the relating hexagram's judgment.",
+  ],
+] as const;
+export function castRule(count: number, locale: Locale, original: string, detail = false) {
+  return locale === "zh" ? original : rulesEn[count][detail ? 1 : 0];
+}
+export function contextLabel(value: string | undefined, locale: Locale) {
+  if (!value || locale === "zh") return value || "";
+  const map: Record<string, string> = {
+    深夜: "Late night",
+    上午: "Morning",
+    中午: "Midday",
+    下午: "Afternoon",
+    傍晚: "Evening",
+    夜晚: "Night",
+    晴朗: "Clear",
+    多云: "Cloudy",
+    有雾: "Foggy",
+    下雨: "Rainy",
+    下雪: "Snowy",
+    阵雨: "Showers",
+    阵雪: "Snow showers",
+    雷雨: "Thunderstorms",
+    天气多变: "Changeable weather",
+  };
+  return map[value] || value;
+}
+export function passageHeading(hex: number, heading: string, locale: Locale) {
+  if (locale === "zh") return heading;
+  if (heading.includes("用九")) return `Hexagram ${hex} · Use of Nines`;
+  if (heading.includes("用六")) return `Hexagram ${hex} · Use of Sixes`;
+  if (heading.includes("卦辞")) return `Hexagram ${hex} · Judgment`;
+  const position = ["初", "二", "三", "四", "五", "上"].findIndex((x) =>
+    heading.includes(`${x}爻`),
+  );
+  return `Hexagram ${hex} · ${position < 0 ? "Selected line" : `Line ${position + 1}`}`;
+}
+export function noteHeading(noteType: string | null, locale: Locale) {
+  if (locale === "zh") return `王弼${noteType || "注"}`;
+  return noteType === "《彖传》注"
+    ? "Wang Bi on the Tuan Commentary"
+    : noteType === "用九／用六注"
+      ? "Wang Bi on the special use text"
+      : "Wang Bi on the line";
+}
